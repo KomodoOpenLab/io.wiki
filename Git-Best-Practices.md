@@ -12,6 +12,10 @@ There's a good introductory screencast video about using git from the command li
 
 http://vimeo.com/33631836
 
+And a much more in-depth video tutorial series here (~6.5 hours):
+
+http://www.lynda.com/Git-tutorials/Git-Essential-Training/100222-2.html
+
 Then, it's time to go deeper and develop a detailed understanding about the rationale for using a distributed version control system (which is what git is) and how a DVCS can make life easier for a software developer.  Chapters 2 and 3 of the following ebook cover these subjects in detail.  Understanding this material is really a prerequisite to using git effectively, either alone or (especially) on a team:
 
 http://git-scm.com/book
