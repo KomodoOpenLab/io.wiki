@@ -1,3 +1,5 @@
+This page summarizes the technical task required as part of the interview process for Komodo's Mobile Developer (Android) position, posted on October 2013. Interviewees should read this page thoroughly and complete the task as soon as possible. Requests for clarification can be sent to info@kmo.do
+
 The goal of the Technical Task is to assess the following:
 * Your ability to follow instructions,
 * Your ability to solve problems independently,
