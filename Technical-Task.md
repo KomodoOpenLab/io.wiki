@@ -6,6 +6,7 @@ The goal of the Technical Task is to assess the following:
 * Your ability to work with complex Android projects,
 * Your ability to work within a distributed development environment,
 * Your ability to become comfortable with new tools, problems, and contexts.
+* your ability to estimate how long a given technical task will take you to complete
 
 ## Objective
 Make a pull-request against the Tecla Next project on github (https://github.com/idrc/tecla-framework), which solves one of the open issues listed at https://github.com/idrc/tecla-framework/issues?state=open
