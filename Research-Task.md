@@ -1,3 +1,5 @@
+This page summarizes the research task required as part of the interview process for Komodo's Mobile Developer (Android) position, posted on October 2013. Interviewees should read this page thoroughly and complete the task as soon as possible. Requests for clarification can be sent to info@kmo.do
+
 The goal of the Research Task is to assess the following:
 * Your ability to complete research in order to resolve problems that do not yet have a given solution,
 * Your ability to work independently,
