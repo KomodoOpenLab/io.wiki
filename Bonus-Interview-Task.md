@@ -10,4 +10,4 @@ The goal of the Bonus Interview Task is to assess the following:
 * Your attention to detail.
 
 ## Objective
-The bonus task consists on preparing a technical document that describes clearly how you would use the `build` endpoint introduced in the [Main Interview Task](https://github.com/KomodoOpenLab/io/wiki/Main-Interview-Task) description, to prevent your fellow interviewees from accessing and/or downloading the files in the build manifest. In other words, could you use the endpoint (as is) to block access to the manifest build files to any app other than your own?
+The bonus task consists on preparing a technical document that details how you would use the `build` endpoint introduced in the [Main Interview Task](https://github.com/KomodoOpenLab/io/wiki/Main-Interview-Task) description, to prevent your fellow interviewees from accessing and/or downloading the files in the build manifest. In other words, could you use the endpoint (as is) to block access to the manifest build files to any app other than your own?
