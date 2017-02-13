@@ -7,9 +7,11 @@ The goal of the Technical Task is to assess the following:
 * Your ability to work within a distributed development environment,
 * Your ability to become comfortable with new tools, problems, and contexts.
 * Your ability to estimate how long a given technical task will take you to complete
+* Your attention to detail
 
 ## Objective
 Create an open-source github repo containing a simple "updater" app that:
+
 1. Uses a GET request to retrieve a 'version' manifest from the following endpoint: https://triggers.losant.com/webhooks/Oamr6kp4Z3cYrk4rZnY5SlLlAAvZ/v1/build. Note that the only query parameter is `type`, which can be either `alpha`, `beta` or `release`.
 2. Downloads the files the manifest refers to.
 3. Presents a dialog to the user showing as much information about the downloaded files as it can be possibly obtained.
