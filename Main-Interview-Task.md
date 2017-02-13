@@ -1,4 +1,4 @@
-This page summarizes the technical task required as part of the interview process for Komodo's Mobile Developer (Android) position, posted on February 2017. Interviewees should read this page thoroughly and complete the task as soon as possible. Requests for clarification can be sent to jorge@kmo.do
+This page summarizes the main interview task required as part of the interview process for Komodo's Mobile Developer (Android) position, posted on February 2017. Interviewees should read this page thoroughly and complete the task as soon as possible. Requests for clarification can be sent to jorge@kmo.do
 
 The goal of the Technical Task is to assess the following:
 * Your ability to follow instructions,
