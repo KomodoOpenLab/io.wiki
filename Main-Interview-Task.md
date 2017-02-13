@@ -12,6 +12,6 @@ The goal of the Technical Task is to assess the following:
 ## Objective
 Create an open-source github repo containing a simple "updater" app that:
 
-1. Uses a GET request to retrieve a 'version' manifest from the following endpoint: https://triggers.losant.com/webhooks/Oamr6kp4Z3cYrk4rZnY5SlLlAAvZ/v1/build. Note that the only query parameter is `type`, which can be either `alpha`, `beta` or `release`.
-2. Downloads the files the manifest refers to.
+1. Uses a GET request to retrieve a 'build manifest' from the following endpoint: https://triggers.losant.com/webhooks/Oamr6kp4Z3cYrk4rZnY5SlLlAAvZ/v1/build (note that the only required query parameter is `type`, which can be either `alpha`, `beta` or `release`).
+2. Downloads the files the build manifest refers to.
 3. Presents a dialog to the user showing as much information about the downloaded files as it can be possibly obtained.
